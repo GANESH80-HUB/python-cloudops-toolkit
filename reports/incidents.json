@@ -1,0 +1,242 @@
+[
+    {
+        "timestamp": "2026-12-01 08:00:12",
+        "level": "INFO",
+        "message": "Application started successfully",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-01 08:05:25",
+        "level": "INFO",
+        "message": "Database connection established",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-01 08:15:41",
+        "level": "INFO",
+        "message": "User authentication service initialized",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-01 09:10:30",
+        "level": "WARNING",
+        "message": "High memory utilization detected",
+        "severity": "MEDIUM"
+    },
+    {
+        "timestamp": "2026-12-01 09:15:10",
+        "level": "INFO",
+        "message": "Memory utilization returned to normal",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-01 10:20:45",
+        "level": "ERROR",
+        "message": "Database connection failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-01 10:21:05",
+        "level": "ERROR",
+        "message": "Database connection failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-01 10:25:30",
+        "level": "INFO",
+        "message": "Database connection restored",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-01 11:30:15",
+        "level": "INFO",
+        "message": "API service running normally",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-01 12:05:20",
+        "level": "WARNING",
+        "message": "API response time exceeded threshold",
+        "severity": "MEDIUM"
+    },
+    {
+        "timestamp": "2026-12-02 08:10:00",
+        "level": "INFO",
+        "message": "Application started successfully",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-02 08:20:15",
+        "level": "INFO",
+        "message": "Database connection established",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-02 09:05:40",
+        "level": "ERROR",
+        "message": "Database connection timeout",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-02 09:06:10",
+        "level": "ERROR",
+        "message": "Database connection timeout",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-02 09:07:25",
+        "level": "ERROR",
+        "message": "Database connection timeout",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-02 09:15:30",
+        "level": "CRITICAL",
+        "message": "Database service unavailable",
+        "severity": "CRITICAL"
+    },
+    {
+        "timestamp": "2026-12-02 09:25:45",
+        "level": "INFO",
+        "message": "Database service restored",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-02 10:30:00",
+        "level": "WARNING",
+        "message": "High CPU utilization detected",
+        "severity": "MEDIUM"
+    },
+    {
+        "timestamp": "2026-12-02 11:00:20",
+        "level": "INFO",
+        "message": "CPU utilization returned to normal",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-02 14:15:10",
+        "level": "ERROR",
+        "message": "API gateway request failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-03 08:00:00",
+        "level": "INFO",
+        "message": "Application started successfully",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-03 08:15:20",
+        "level": "INFO",
+        "message": "Database connection established",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-03 09:00:30",
+        "level": "WARNING",
+        "message": "High memory utilization detected",
+        "severity": "MEDIUM"
+    },
+    {
+        "timestamp": "2026-12-03 09:05:15",
+        "level": "ERROR",
+        "message": "Database connection failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-03 09:05:45",
+        "level": "ERROR",
+        "message": "Database connection failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-03 09:10:20",
+        "level": "CRITICAL",
+        "message": "Application service unavailable",
+        "severity": "CRITICAL"
+    },
+    {
+        "timestamp": "2026-12-03 09:20:30",
+        "level": "INFO",
+        "message": "Application service restarted",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-03 10:15:00",
+        "level": "WARNING",
+        "message": "API response time exceeded threshold",
+        "severity": "MEDIUM"
+    },
+    {
+        "timestamp": "2026-12-03 10:25:15",
+        "level": "ERROR",
+        "message": "API gateway request failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-03 11:30:45",
+        "level": "INFO",
+        "message": "API service recovered",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-04 08:05:10",
+        "level": "INFO",
+        "message": "Application started successfully",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-04 08:20:30",
+        "level": "INFO",
+        "message": "Database connection established",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-04 09:15:00",
+        "level": "ERROR",
+        "message": "Authentication service failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-04 09:16:20",
+        "level": "ERROR",
+        "message": "Authentication service failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-04 09:25:40",
+        "level": "WARNING",
+        "message": "Authentication response delay",
+        "severity": "MEDIUM"
+    },
+    {
+        "timestamp": "2026-12-04 10:10:15",
+        "level": "CRITICAL",
+        "message": "Authentication service unavailable",
+        "severity": "CRITICAL"
+    },
+    {
+        "timestamp": "2026-12-04 10:30:00",
+        "level": "INFO",
+        "message": "Authentication service restored",
+        "severity": "LOW"
+    },
+    {
+        "timestamp": "2026-12-04 11:45:20",
+        "level": "WARNING",
+        "message": "Disk utilization exceeded threshold",
+        "severity": "MEDIUM"
+    },
+    {
+        "timestamp": "2026-12-04 12:00:30",
+        "level": "ERROR",
+        "message": "Disk monitoring service failed",
+        "severity": "HIGH"
+    },
+    {
+        "timestamp": "2026-12-04 13:10:45",
+        "level": "INFO",
+        "message": "Disk monitoring service recovered",
+        "severity": "LOW"
+    }
+]

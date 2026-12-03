@@ -1,0 +1,15 @@
+{
+    "total_log_entries": 40,
+    "log_level_counts": {
+        "INFO": 18,
+        "WARNING": 7,
+        "ERROR": 12,
+        "CRITICAL": 3
+    },
+    "repeated_errors": {
+        "Database connection failed": 4,
+        "Database connection timeout": 3,
+        "API gateway request failed": 2,
+        "Authentication service failed": 2
+    }
+}
